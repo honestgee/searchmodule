@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Results Summary</title>
+    <link rel="stylesheet" href="searchstyle.css">
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+</head>
+<body>
+
+    <div class="container" id="summaryContainer">
+        <a href="index.html" class="back-btn">← Return to Search Hub</a>
+        
+        <h1>Search & Filter Analytics</h1>
+        
+        <div class="summary-box">
+            <p><strong>Search Query Parameters:</strong> <span id="searchSummary">Loading...</span></p>
+            <p><strong>Total Matches Discovered:</strong> <span id="matchCount">0</span> entry(ies)</p>
+        </div>
+
+        <h2>Filtered Dataset Results</h2>
+        <br>
+        <div id="summaryResultsDisplay" class="results-container">
+            </div>
+    </div>
+
+    <script src="search.js"></script>
+</body>
+</html>

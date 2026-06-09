@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mokaya Tech Hub - Search System</title>
+    <link rel="stylesheet" href="searchstyle.css">
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="terminal-welcome">guest@mokaya-tech-hub:~$ run search_engine.sh</div>
+        <h1>Search & Filter Web Application</h1>
+    </header>
+
+    <main>
+        <section class="search-panel">
+            <h2>Query Filter Console</h2>
+            <form id="searchForm" onsubmit="return false;">
+                <div class="search-box-container">
+                    <input type="text" id="searchInput" placeholder="Enter keywords to query dataset...">
+                    <button type="button" id="searchBtn">EXECUTE SEARCH</button>
+                </div>
+
+                <div class="filter-container">
+                    <label for="categoryFilter">System Category Filter:</label>
+                    <select id="categoryFilter">
+                        <option value="ALL">-- ALL CATEGORIES --</option>
+                        <option value="Cybersecurity">Cybersecurity</option>
+                        <option value="Development">Development</option>
+                        <option value="Networking">Networking</option>
+                        <option value="Automation">Automation</option>
+                    </select>
+                </div>
+            </form>
+        </section>
+
+        <section class="results-panel">
+            <h3>Live Engine Output</h3>
+            <div id="liveSummary" class="summary-text"></div>
+            <div id="resultsDisplay" class="results-box">
+                </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mokaya Tech Hub. Search Terminal V1.0.0</p>
+    </footer>
+
+    <script src="search.js"></script>
+</body>
+</html>
